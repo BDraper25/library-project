@@ -61,4 +61,6 @@ newBookForm.addEventListener("submit", function(event) {
     addBookToLibrary(title, author, pages, read);
 
     displayBooks();
+
+    bookDialog.close();
 });
