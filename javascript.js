@@ -30,6 +30,12 @@ function displayBooks () {
         bookCard.classList.add("book-card");
         bookCard.dataset.bookId = book.id;
         bookCard.textContent = `${book.title} by ${book.author}, ${book.pages} pages, ${book.read ? "already read" : "not read yet"}`;
+
+        const removeButton = document.createElement("button");
+        removeButton.textContent = "Remove";
+        removeButton.classList.add("remove-book-btn");
+        bookCard.appendChild(removeButton);
+        
         libraryContainer.appendChild(bookCard);
     })
 };
