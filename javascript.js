@@ -36,6 +36,10 @@ function displayBooks () {
 displayBooks();
 
 const newBookButton = document.querySelector("#new-book-btn");
-const dialog = document.querySelector("#book-dialog");
+const bookDialog = document.querySelector("#book-dialog");
 const newBookForm = document.querySelector("#book-form");
 const cancelBtn = document.querySelector("#cancel-btn");
+
+newBookButton.addEventListener("click", function() {
+    bookDialog.showModal();
+});
