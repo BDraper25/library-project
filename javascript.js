@@ -59,4 +59,6 @@ newBookForm.addEventListener("submit", function(event) {
     const read = formData.has("read");
 
     addBookToLibrary(title, author, pages, read);
+
+    displayBooks();
 });
