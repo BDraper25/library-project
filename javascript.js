@@ -66,6 +66,15 @@ libraryContainer.addEventListener("click", function(event) {
 
         displayBooks();
     };
+
+    if (event.target.matches(".read-book-btn")) {
+        const bookCard = event.target.closest(".book-card");
+        const bookId = bookCard.dataset.bookId;
+
+        const book = myLibrary.find(function(book) {
+            return book.id === bookId;
+        });
+    };
 });
 
 const newBookButton = document.querySelector("#new-book-btn");
