@@ -23,5 +23,7 @@ addBookToLibrary("Dune", "Frank Herbert", 412, false);
 console.log(myLibrary);
 
 function displayBooks () {
-    
-}
+    myLibrary.forEach(function(book) {
+        console.log(book.title)
+    })
+};
