@@ -8,3 +8,8 @@ function Book(title, author, pages, read) {
 
     this.id = crypto.randomUUID();
 };
+
+function addBookToLibrary(title, author, pages, read) {
+    const newBook = new Book(title, author, pages, read);
+    myLibrary.push(newBook);
+};
