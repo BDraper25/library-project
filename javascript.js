@@ -54,6 +54,8 @@ libraryContainer.addEventListener("click", function(event) {
         });
 
         myLibrary.splice(bookIndex, 1);
+
+        displayBooks();
     }
 }
 
