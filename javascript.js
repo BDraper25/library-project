@@ -20,6 +20,7 @@ addBookToLibrary("1984", "George Orwell", 328, true);
 
 addBookToLibrary("Dune", "Frank Herbert", 412, false);
 
+const libraryContainer = document.querySelector("#library-container");
 const bookCard = document.createElement("div");
 bookCard.classList.add("book-card");
 
