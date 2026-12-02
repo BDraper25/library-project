@@ -27,6 +27,7 @@ function displayBooks () {
         const bookCard = document.createElement("div");
         bookCard.classList.add("book-card");
         bookCard.textContent = `${book.title} by ${book.author}, ${book.pages} pages, ${book.read ? "already read" : "not read yet"}`;
+        libraryContainer.appendChild(bookCard);
     })
 };
 
