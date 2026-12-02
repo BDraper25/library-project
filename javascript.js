@@ -20,7 +20,7 @@ addBookToLibrary("1984", "George Orwell", 328, true);
 
 addBookToLibrary("Dune", "Frank Herbert", 412, false);
 
-console.log(myLibrary);
+const bookCard = document.createElement("div");
 
 function displayBooks () {
     myLibrary.forEach(function(book) {
@@ -29,3 +29,4 @@ function displayBooks () {
 };
 
 displayBooks();
+
