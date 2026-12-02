@@ -52,6 +52,8 @@ libraryContainer.addEventListener("click", function(event) {
         const bookIndex = myLibrary.findIndex(function(book) {
             return book.id === bookId;
         });
+
+        myLibrary.splice(bookIndex, 1);
     }
 }
 
