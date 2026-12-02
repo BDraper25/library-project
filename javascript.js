@@ -35,12 +35,16 @@ function displayBooks () {
         removeButton.textContent = "Remove";
         removeButton.classList.add("remove-book-btn");
         bookCard.appendChild(removeButton);
-        
+
         libraryContainer.appendChild(bookCard);
     })
 };
 
 displayBooks();
+
+libraryContainer.addEventListener("click", function(event) {
+    
+}
 
 const newBookButton = document.querySelector("#new-book-btn");
 const bookDialog = document.querySelector("#book-dialog");
