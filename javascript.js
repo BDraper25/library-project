@@ -43,3 +43,9 @@ const cancelBtn = document.querySelector("#cancel-btn");
 newBookButton.addEventListener("click", function() {
     bookDialog.showModal();
 });
+
+bookDialog.close();
+
+newBookForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+});
