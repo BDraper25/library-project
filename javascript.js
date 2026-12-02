@@ -36,6 +36,7 @@ function displayBooks () {
         bookCard.textContent = `${book.title} by ${book.author}, ${book.pages} pages, ${book.read ? "already read" : "not read yet"}`;
 
         const readButton = document.createElement("button");
+        readButton.textContent = book.read ? "Mark as Unread" : "Mark as Read";
 
         const removeButton = document.createElement("button");
         removeButton.textContent = "Remove";
