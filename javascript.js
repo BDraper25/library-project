@@ -44,8 +44,10 @@ displayBooks();
 
 libraryContainer.addEventListener("click", function(event) {
     if (event.target.matches(".remove-book-btn")) {
-        
+
         const bookCard = event.target.closest(".book-card");
+
+        const bookId = bookCard.dataset.bookId;
     }
 }
 
