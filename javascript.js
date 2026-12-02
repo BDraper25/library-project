@@ -37,6 +37,8 @@ function displayBooks () {
 
         const readButton = document.createElement("button");
         readButton.textContent = book.read ? "Mark as Unread" : "Mark as Read";
+        readButton.classList.add("read-book-btn");
+        bookCard.appendChild(readButton);
 
         const removeButton = document.createElement("button");
         removeButton.textContent = "Remove";
