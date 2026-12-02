@@ -13,3 +13,11 @@ function addBookToLibrary(title, author, pages, read) {
     const newBook = new Book(title, author, pages, read);
     myLibrary.push(newBook);
 };
+
+addBookToLibrary("The Hobbit", "J.R.R. Tolkien", 295, true);
+
+addBookToLibrary("1984", "George Orwell", 328, true);
+
+addBookToLibrary("Dune", "Frank Herbert", 412, false);
+
+console.log(myLibrary);
