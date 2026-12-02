@@ -55,6 +55,6 @@ newBookForm.addEventListener("submit", function(event) {
 
     const title = formData.get("title");
     const author = formData.get("author");
-    const pages = formData.get("pages");
-    const read = formData.get("read");
+    const pages = Number(formData.get("pages"));
+    const read = formData.has("read");
 });
