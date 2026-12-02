@@ -74,6 +74,10 @@ libraryContainer.addEventListener("click", function(event) {
         const book = myLibrary.find(function(book) {
             return book.id === bookId;
         });
+
+        book.toggleRead();
+
+        displayBooks();
     };
 });
 
