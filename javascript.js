@@ -23,6 +23,8 @@ addBookToLibrary("Dune", "Frank Herbert", 412, false);
 const libraryContainer = document.querySelector("#library-container");
 
 function displayBooks () {
+    libraryContainer.innerHTML = "";
+
     myLibrary.forEach(function(book) {
         const bookCard = document.createElement("div");
         bookCard.classList.add("book-card");
