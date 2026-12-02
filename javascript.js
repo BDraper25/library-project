@@ -43,7 +43,9 @@ function displayBooks () {
 displayBooks();
 
 libraryContainer.addEventListener("click", function(event) {
-    
+    if (event.target.matches(".remove-book-btn")) {
+        
+    }
 }
 
 const newBookButton = document.querySelector("#new-book-btn");
