@@ -44,7 +44,9 @@ newBookButton.addEventListener("click", function() {
     bookDialog.showModal();
 });
 
-bookDialog.close();
+cancelBtn.addEventListener("click", function() {
+    bookDialog.close();
+});
 
 newBookForm.addEventListener("submit", function(event) {
     event.preventDefault();
