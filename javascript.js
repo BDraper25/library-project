@@ -56,8 +56,8 @@ libraryContainer.addEventListener("click", function(event) {
         myLibrary.splice(bookIndex, 1);
 
         displayBooks();
-    }
-}
+    };
+});
 
 const newBookButton = document.querySelector("#new-book-btn");
 const bookDialog = document.querySelector("#book-dialog");
