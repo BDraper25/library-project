@@ -50,4 +50,11 @@ cancelBtn.addEventListener("click", function() {
 
 newBookForm.addEventListener("submit", function(event) {
     event.preventDefault();
+
+    const formData = new FormData(newBookForm);
+
+    const title = formData.get("title");
+    const author = formData.get("author");
+    const pages = formData.get("pages");
+    const read = formData.get("read");
 });
