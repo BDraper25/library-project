@@ -48,6 +48,10 @@ libraryContainer.addEventListener("click", function(event) {
         const bookCard = event.target.closest(".book-card");
 
         const bookId = bookCard.dataset.bookId;
+
+        const bookIndex = myLibrary.findIndex(function(book) {
+            return book.id === bookId;
+        });
     }
 }
 
