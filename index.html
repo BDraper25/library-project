@@ -12,9 +12,19 @@
 
     <button id="new-book-btn" type="button">New Book</button>
     <dialog id="book-dialog">
+        <form id="book-form">
+            
+            <input type="text" class="book-title" required>
+            <input type="text" class="book-author" required>
+            <input type="number" class="book-pages" required>
+            <input type="checkbox" class="book-status" required>
 
+            <button type="submit">Add Book</button>
+            <button type="button" id="cancel-btn">Cancel</button>
+            
+        </form>
     </dialog>
-    
+
     <div id="library-container"></div>
     
 </body>
