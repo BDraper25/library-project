@@ -63,4 +63,6 @@ newBookForm.addEventListener("submit", function(event) {
     displayBooks();
 
     bookDialog.close();
+
+    newBookForm.reset();
 });
